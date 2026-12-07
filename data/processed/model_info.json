@@ -1,0 +1,25 @@
+{
+  "selected": "Gradient Boosting (median)",
+  "weighted": true,
+  "params": {
+    "max_depth": 3,
+    "learning_rate": 0.06,
+    "min_samples_leaf": 20
+  },
+  "features": [
+    "LVL",
+    "D1",
+    "D2",
+    "ROLL3",
+    "ROLL5",
+    "EXP",
+    "LVLCHG5",
+    "N_WELLS",
+    "N_PAIRED_PREV"
+  ],
+  "test_start_year": 2004,
+  "last_complete_year": 2025,
+  "min_wells": 5,
+  "interval_coverage_target": 0.8,
+  "interval_coverage_test": 0.8319415448851775
+}

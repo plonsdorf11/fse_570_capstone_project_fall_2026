@@ -1,0 +1,73 @@
+{
+  "model": "Gradient Boosting (median)",
+  "test_years": [
+    2004,
+    2024
+  ],
+  "headline_all_rows": {
+    "n": 958.0,
+    "MAE model": 1.5085,
+    "MAE no-change": 1.6487,
+    "RMSE model": 4.294,
+    "RMSE no-change": 4.3088,
+    "MAE skill": 0.085,
+    "RMSE skill": 0.0034
+  },
+  "headline_well_measured": {
+    "n": 640.0,
+    "MAE model": 0.8134,
+    "MAE no-change": 1.0454,
+    "RMSE model": 1.405,
+    "RMSE no-change": 1.7042,
+    "MAE skill": 0.222,
+    "RMSE skill": 0.1755
+  },
+  "bootstrap": {
+    "all test rows": {
+      "basins": 49,
+      "MAE skill": 0.085,
+      "MAE 95% CI": [
+        0.02,
+        0.174
+      ],
+      "RMSE skill": 0.003,
+      "RMSE 95% CI": [
+        -0.013,
+        0.083
+      ],
+      "P(MAE skill > 0)": 0.998
+    },
+    "target on \u22655 wells": {
+      "basins": 38,
+      "MAE skill": 0.222,
+      "MAE 95% CI": [
+        0.099,
+        0.324
+      ],
+      "RMSE skill": 0.176,
+      "RMSE 95% CI": [
+        0.047,
+        0.297
+      ],
+      "P(MAE skill > 0)": 1.0
+    },
+    "\u22655 wells at forecast time": {
+      "basins": 38,
+      "MAE skill": 0.216,
+      "MAE 95% CI": [
+        0.097,
+        0.315
+      ],
+      "RMSE skill": 0.181,
+      "RMSE 95% CI": [
+        0.04,
+        0.286
+      ],
+      "P(MAE skill > 0)": 1.0
+    }
+  },
+  "interval_coverage_all": 0.8319415448851775,
+  "grace_spearman_rho": 0.030422412088488726,
+  "basins_scored": 31,
+  "basins_model_better": 21
+}

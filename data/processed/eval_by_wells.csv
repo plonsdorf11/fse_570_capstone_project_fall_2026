@@ -1,0 +1,4 @@
+WELL_GROUP,rows,MAE model,MAE no-change,RMSE model,RMSE no-change,interval coverage,MAE skill,RMSE skill
+<5 wells,318.0,2.895,2.862,7.211,7.117,0.78,-0.011,-0.013
+5–14 wells,267.0,0.879,0.967,1.427,1.526,0.801,0.092,0.065
+15+ wells,373.0,0.778,1.102,1.251,1.685,0.898,0.294,0.258
