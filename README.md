@@ -30,6 +30,10 @@ Arizona-Water-Conservation/
 
 ## Installation and execution
 
+The app is available at https://fse570capstoneprojectfall2026-pewkc87cvhx56hsmjuqqhw.streamlit.app/
+
+Alternatively, follow the instructions below to host locally:
+
 Use Python 3.11 or 3.12. From the repository root:
 
 ```bash
